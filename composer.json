@@ -1,0 +1,43 @@
+{
+    "name": "jawitold/deprecated-route-bundle",
+    "description": "Symfony bundle that marks controller routes deprecated: RFC 9745 Deprecation + successor Link headers and optional NelmioApiDoc deprecated operations.",
+    "keywords": ["symfony", "bundle", "deprecation", "routing", "rfc9745", "openapi", "nelmio", "api"],
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "JaWitold"
+        }
+    ],
+    "require": {
+        "php": ">=8.5",
+        "symfony/config": "^7.4|^8.0",
+        "symfony/dependency-injection": "^7.4|^8.0",
+        "symfony/event-dispatcher": "^7.4|^8.0",
+        "symfony/http-foundation": "^7.4|^8.0",
+        "symfony/http-kernel": "^7.4|^8.0",
+        "symfony/routing": "^7.4|^8.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.94",
+        "nelmio/api-doc-bundle": "^5.0",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^13"
+    },
+    "suggest": {
+        "nelmio/api-doc-bundle": "Marks deprecated routes as deprecated operations in the generated OpenAPI document."
+    },
+    "autoload": {
+        "psr-4": {
+            "JaWitold\\DeprecatedRouteBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JaWitold\\DeprecatedRouteBundle\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
